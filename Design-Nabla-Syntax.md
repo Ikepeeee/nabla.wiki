@@ -26,6 +26,13 @@ type Bool = { False, True }
 ```
 
 ```
+record Parson
+  - name :: String
+  - birthday :: Date
+  - age :: Integer
+```
+
+```
 type a in Int
   | a > 0 = PInt
   | a < 0 = NInt
