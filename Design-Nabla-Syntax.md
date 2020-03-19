@@ -21,15 +21,27 @@ b :: String
 ```
 
 ```
-type Day = { Sunday, Monday, ... , Saturday }
-type Bool = { False, True }
+type Day = Sunday | Monday | ... | Saturday
+type Bool = False | True
 ```
 
 ```
-record Parson
-  - name :: String
-  - birthday :: Date
-  - age :: Integer
+type Pair = (Day, Bool)
+type Triple = (Day, Int, Bool)
+```
+
+```
+type Parson =
+  { name :: String
+  , birthday :: Date
+  , age :: Integer
+  }
+parson :: Parson
+parson = 
+  { name: "alice"
+  , birthday: "2000-01-01"
+  , age: 20
+  }
 ```
 
 ```
