@@ -1,3 +1,4 @@
+## Comments
 
 ```
 // line comment
@@ -6,10 +7,14 @@ block comment
 */
 ```
 
+## Binding
+
 ```
 a = 1
 a // 1
 ```
+
+## Describe Type
 
 ```
 a :: Int
@@ -19,6 +24,8 @@ a = 1
 ```
 b :: String
 ```
+
+## ADT
 
 ```
 type Day = Sunday | Monday | ... | Saturday
@@ -45,6 +52,12 @@ parson =
 ```
 
 ```
+data Maybe a = { Nothing, Just a }
+```
+
+## Sieve Type
+
+```
 type a in Int
   | a > 0 = PInt
   | a < 0 = NInt
@@ -58,9 +71,7 @@ type EmptyString = { a in String | a == "" }
 type FillString = not EmptyString
 ```
 
-```
-data Maybe a = { Nothing, Just a }
-```
+## Type Inference Pattern Match
 
 ```
 add :: PInt -> PInt -> PInt
