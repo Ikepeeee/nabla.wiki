@@ -83,3 +83,17 @@ add :: Odd -> Even -> Odd
 add :: Zero -> Zero -> Zero
 add :: Int -> Int -> Int
 ```
+
+## Class
+
+```
+class Eq a where
+  (==) :: a -> a -> Bool
+```
+
+```
+instance Eq Bool where
+  True == True = True
+  False == False = True
+  _ == _ = False
+```
