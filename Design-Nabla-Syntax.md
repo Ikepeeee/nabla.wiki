@@ -60,6 +60,10 @@ data Maybe a = { Nothing, Just a }
 ```
 type PosInt = { a :: Int | 0 < a }
 type NegInt = { a :: Int | a < 0 }
+
+type SumZero = { a :: (Int, Int) | (fst a) + (snd a) == 0 }
+// pair :: SumZero
+// pair = (1, -1)
 ```
 
 ## Class
